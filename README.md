@@ -60,11 +60,19 @@ PROCEDURE
  Save the file 
 # TABULATION
 
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-30 at 9 27 37 AM" src="https://github.com/user-attachments/assets/236b6cb4-e921-40ad-8f8e-d7ba74238b0e" />
+
 # CALCULATION
+
+<img width="813" height="1280" alt="WhatsApp Image 2026-12-30 at 9 28 10 AM" src="https://github.com/user-attachments/assets/9741181d-c0a4-4e06-a013-b12f0f22fe70" />
+
+<img width="750" height="1280" alt="WhatsApp Image 2026-12-30 at 9 28 36 AM" src="https://github.com/user-attachments/assets/c6148619-bf35-4075-b6e8-607d1aeaa017" />
 
 # MODEL GRAPH 
 
+<img width="760" height="715" alt="WhatsApp Image 2026-12-30 at 9 30 21 AM" src="https://github.com/user-attachments/assets/55066d60-7397-4284-bc79-c97f55cf974f" />
+
 # RESULT
 
-
+Thus the Amplitude Modulation(AM) signal was successfully generated using scilab.
 
